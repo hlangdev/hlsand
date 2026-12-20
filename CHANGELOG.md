@@ -5,6 +5,7 @@ All notable changes to `hlsand` are documented in this file.
 ## [Unreleased]
 
 ### Added
+- Added FreeBSD support to `scripts/install.sh`, including `fetch` and `wget` download fallbacks, `amd64` baseline CPU detection (`x86-64-v2`), automatic `hlc` installation when missing (unless `--offline` is set), source tarball fallback when `git` is unavailable, and a `--run` option.
 - Added application icon (`assets/hlsand.svg`) and desktop launcher entry (`assets/hlsand.desktop`) for Linux and FreeBSD desktop environments (`Game;Simulation;`, `StartupWMClass=hlsand`).
 
 ### Changed
