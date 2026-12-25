@@ -2,7 +2,7 @@
 
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD_3--Clause-green.svg)](LICENSE)
 
-A multi-threaded 2M-pixel falling-sand and thermodynamics sandbox written in **H** (`src/hlsand.hln`), using [`hlwin`](https://github.com/buntatoes/hllibs/tree/main/hlwin) for Wayland/X11 windowing and [`hlgraphics`](https://github.com/buntatoes/hllibs/tree/main/hlgraphics) for the HUD overlay.
+A multi-threaded 2M-pixel falling-sand and thermodynamics sandbox written in **H** (`src/hlsand.hln`), using [`hlwin`](https://github.com/hlangdev/hllibs/tree/main/hlwin) for Wayland/X11 windowing and [`hlgraphics`](https://github.com/hlangdev/hllibs/tree/main/hlgraphics) for the HUD overlay.
 
 Paint, ignite, dissolve, zoom, and reshape procedurally generated worlds across a default `1920x1080` grid (`2,073,600` cells) rendered on CPU with zero garbage collection in the simulation and render loops (`@[nogc]`).
 
@@ -14,16 +14,16 @@ Paint, ignite, dissolve, zoom, and reshape procedurally generated worlds across 
 
 ## Try It Now
 
-Install and run immediately in one command (installs the [H toolchain](https://github.com/buntatoes/h-lang) automatically if it is not already in `PATH`):
+Install and run immediately in one command (installs the [H toolchain](https://github.com/hlangdev/h-lang) automatically if it is not already in `PATH`):
 
 **Linux:**
 ```sh
-curl -fsSL https://raw.githubusercontent.com/buntatoes/hlsand/main/scripts/install.sh | sh && ~/.local/bin/hlsand
+curl -fsSL https://raw.githubusercontent.com/hlangdev/hlsand/main/scripts/install.sh | sh && ~/.local/bin/hlsand
 ```
 
 **FreeBSD:**
 ```sh
-fetch -qo - https://raw.githubusercontent.com/buntatoes/hlsand/main/scripts/install.sh | sh && ~/.local/bin/hlsand
+fetch -qo - https://raw.githubusercontent.com/hlangdev/hlsand/main/scripts/install.sh | sh && ~/.local/bin/hlsand
 ```
 
 Start in a window instead of fullscreen by adding `--windowed` at the end (for example, `... && ~/.local/bin/hlsand --windowed`).
@@ -33,26 +33,26 @@ Start in a window instead of fullscreen by adding `--windowed` at the end (for e
 ### Install only (custom prefix supported via `PREFIX=/usr/local sh`)
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/buntatoes/hlsand/main/scripts/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/hlangdev/hlsand/main/scripts/install.sh | sh
 ```
 
 ### `hlpkg` package manager
 
 ```sh
-hlpkg install buntatoes/hlsand --name hlsand
+hlpkg install hlangdev/hlsand --name hlsand
 ```
 
 ### Build from source
 
 ```sh
-git clone https://github.com/buntatoes/hlsand.git
+git clone https://github.com/hlangdev/hlsand.git
 cd hlsand
 make build
 make test
 make install
 ```
 
-This installs `hlsand` to `~/.local/bin/hlsand` and the manual page to `~/.local/share/man/man1/hlsand.1` (`man 1 hlsand`).
+This installs `hlsand` to `~/.local/bin/hlsand`, the manual page to `~/.local/share/man/man1/hlsand.1` (`man 1 hlsand`), and the desktop launcher entry and icon (`hlsand.desktop` / `hlsand.svg`) under `~/.local/share`.
 
 ## Quick Start
 
