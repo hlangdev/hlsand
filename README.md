@@ -9,9 +9,6 @@ Paint, ignite, dissolve, zoom, and reshape procedurally generated worlds across 
 > [!WARNING]
 > Linux and FreeBSD (`x86_64` / `amd64`, Wayland or X11/XWayland). Results and compatibility on different hardware or desktop setups may vary.
 
-> [!NOTE]
-> **Developer's Note:** AI was used throughout development of this project.
-
 ## Try It Now
 
 Install and run immediately in one command (installs the [H toolchain](https://github.com/hlangdev/h-lang) automatically if it is not already in `PATH`):
