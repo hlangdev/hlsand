@@ -11,7 +11,7 @@ Paint, ignite, dissolve, zoom, and reshape procedurally generated worlds across 
 
 ## Try It Now
 
-Install and run immediately in one command (installs the [H toolchain](https://github.com/hlangdev/h-lang) automatically if it is not already in `PATH`):
+Install and run immediately in one command (installs the [H toolchain](https://github.com/hlangdev/H) automatically if it is not already in `PATH`):
 
 **Linux:**
 ```sh
