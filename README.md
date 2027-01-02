@@ -103,4 +103,4 @@ Contributions, bug fixes, and test reports on different Linux setups and monitor
 
 ## License
 
-BSD 3-Clause License (`Copyright (c) 2026 buntatoes`). See [LICENSE](LICENSE).
+BSD 3-Clause License (`Copyright (c) 2026 The H Project Contributors`). See [LICENSE](LICENSE).
